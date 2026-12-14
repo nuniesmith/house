@@ -1,8 +1,8 @@
 # House redesign (November 2026): model notes and build spec
 
 The main floor and the basement were redrawn. The plans are
-[`main_floor.jpg`](main_floor.jpg) and [`basement.jpg`](basement.jpg); the
-Oct 30 [`floor_plan.JPEG`](floor_plan.JPEG) is the version before them.
+`main_floor.jpg` *(removed 2026-12-14)* and `basement.jpg` *(removed 2026-12-14)*; the
+Oct 30 `floor_plan.JPEG` *(removed 2026-12-14)* is the version before them.
 This document covers:
 
 1. how the plans were turned into the OpenSCAD model, and what changed on the way;
@@ -41,7 +41,7 @@ and a glazed exit door (section 7).
 - See [`../permit/README.md`](../permit/README.md).
 
 The site is rural Alberta (see
-[`../House-Review-and-Research-2026-10-28.md`](../House-Review-and-Research-2026-10-28.md)).
+[`../House-Review-and-Research-2026-10-28.md`](House-Review-and-Research-2026-10-28.md)).
 Code references are to the National Building Code, Alberta Edition (NBC-AE), and to CSA A23.1.
 
 > **Not construction documents.** The sizes below are a planning basis for
@@ -51,27 +51,27 @@ Code references are to the National Building Code, Alberta Edition (NBC-AE), and
 > Code values quoted from secondary sources are marked *verify* and must be
 > checked against the current CSA A23.1 and NBC-AE text.
 
-![Cutaway: both levels, cut east-west](cutaway.png)
+*(Image removed 2026-12-14 as superseded: Cutaway: both levels, cut east-west, `docs/house/cutaway.png`. Restore with `git checkout ab36edc -- docs/house/cutaway.png`.)*
 
 ## 1. The model
 
 | View | File |
 |---|---|
-| Main floor plan | [`main_floor_plan.png`](main_floor_plan.png) |
-| Basement plan | [`basement_plan.png`](basement_plan.png) |
-| Section A: east-west through the stair, theater and pool | [`section_a.png`](section_a.png) |
-| Section B: along the stair | [`section_b.png`](section_b.png) |
-| Section C: through the theater | [`section_c.png`](section_c.png) |
-| Section D: through the pool and spa | [`section_d.png`](section_d.png) |
-| Section E: along the basement exit stair | [`section_e.png`](section_e.png) |
-| The exit stair, from the back yard and cut open | [`exit_stair.png`](exit_stair.png), [`exit_stair_cut.png`](exit_stair_cut.png) |
-| The basement light wells | [`light_wells.png`](light_wells.png) |
-| The basement alone, in 3D | [`basement_3d.png`](basement_3d.png) |
-| Foundation alone | [`foundation.png`](foundation.png) |
-| Both levels, apart | [`house_exploded.png`](house_exploded.png) |
-| Outside | [`house_front.png`](house_front.png), [`house_back.png`](house_back.png) |
+| Main floor plan | `main_floor_plan.png` *(removed 2026-12-14)* |
+| Basement plan | `basement_plan.png` *(removed 2026-12-14)* |
+| Section A: east-west through the stair, theater and pool | `section_a.png` *(removed 2026-12-14)* |
+| Section B: along the stair | `section_b.png` *(removed 2026-12-14)* |
+| Section C: through the theater | `section_c.png` *(removed 2026-12-14)* |
+| Section D: through the pool and spa | `section_d.png` *(removed 2026-12-14)* |
+| Section E: along the basement exit stair | `section_e.png` *(removed 2026-12-14)* |
+| The exit stair, from the back yard and cut open | `exit_stair.png` *(removed 2026-12-14)*, `exit_stair_cut.png` *(removed 2026-12-14)* |
+| The basement light wells | `light_wells.png` *(removed 2026-12-14)* |
+| The basement alone, in 3D | `basement_3d.png` *(removed 2026-12-14)* |
+| Foundation alone | `foundation.png` *(removed 2026-12-14)* |
+| Both levels, apart | `house_exploded.png` *(removed 2026-12-14)* |
+| Outside | `house_front.png` *(removed 2026-12-14)*, `house_back.png` *(removed 2026-12-14)* |
 
-![Section A](section_a.png)
+*(Image removed 2026-12-14 as superseded: Section A, `docs/house/section_a.png`. Restore with `git checkout ab36edc -- docs/house/section_a.png`.)*
 
 ### 1.1 One coordinate frame for both floors
 
@@ -176,7 +176,7 @@ Model: `models/foundation.scad`, and `mode = "foundation"` in
 `models/house_combined.scad`. Alberta practice is in the research
 document, §1.3–1.5.
 
-![Foundation](foundation.png)
+*(Image removed 2026-12-14 as superseded: Foundation, `docs/house/foundation.png`. Restore with `git checkout ab36edc -- docs/house/foundation.png`.)*
 
 ### 3.1 Basement walls and footings
 
@@ -260,7 +260,7 @@ The pool pit adds a second, deeper drain loop (section 4.4).
 
 ## 4. Pool and hot tub: the concrete
 
-![Section D: pool and spa](section_d.png)
+*(Image removed 2026-12-14 as superseded: Section D: pool and spa, `docs/house/section_d.png`. Restore with `git checkout ab36edc -- docs/house/section_d.png`.)*
 
 ### 4.1 Geometry, as drawn on the basement plan
 
@@ -373,7 +373,7 @@ The pool pit adds a second, deeper drain loop (section 4.4).
 
 ## 5. Home theater: the stepped floor
 
-![Section C: theater](section_c.png)
+*(Image removed 2026-12-14 as superseded: Section C: theater, `docs/house/section_c.png`. Restore with `git checkout ab36edc -- docs/house/section_c.png`.)*
 
 ### 5.1 Layout
 
@@ -445,7 +445,7 @@ front spectator's eye. It is the standard way to size risers [S17].
 
 ## 6. Basement exit stair
 
-![The exit stair, cut along its length](exit_stair_cut.png)
+*(Image removed 2026-12-14 as superseded: The exit stair, cut along its length, `docs/house/exit_stair_cut.png`. Restore with `git checkout ab36edc -- docs/house/exit_stair_cut.png`.)*
 
 The basement plan has no way out but the main stair. As in the previous
 design, the model adds an exterior stair in an **areaway**: a walled,
@@ -468,7 +468,7 @@ rules them out.
 
 ### 6.2 The design
 
-![The exit stair from the back yard](exit_stair.png)
+*(Image removed 2026-12-14 as superseded: The exit stair from the back yard, `docs/house/exit_stair.png`. Restore with `git checkout ab36edc -- docs/house/exit_stair.png`.)*
 
 - **Door:** a 3'-6" exterior door in the gym's north wall, between the
   treadmill and the power rack.
@@ -534,7 +534,7 @@ porches, where no well can go.
 
 ### 7.2 The plan
 
-![Basement light wells](light_wells.png)
+*(Image removed 2026-12-14 as superseded: Basement light wells, `docs/house/light_wells.png`. Restore with `git checkout ab36edc -- docs/house/light_wells.png`.)*
 
 | Room | Window | Light well | Notes |
 |---|---|---|---|

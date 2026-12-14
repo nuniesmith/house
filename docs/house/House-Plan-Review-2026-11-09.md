@@ -368,7 +368,7 @@ Land first, because it sets the numbers everything else depends on. Then the cod
 
 ## Files
 
-- [`plan_facts.md`](../review-agents/run-2026-11-09/plan_facts.md): every measured number, sourced. [`renders/`](../review-agents/run-2026-11-09/renders/): labelled plans of both levels.
+- [`plan_facts.md`](../review-agents/run-2026-11-09/plan_facts.md): every measured number, sourced. `renders/` *(removed 2026-12-14 as superseded; in git history at `ab36edc`)*: labelled plans of both levels.
 - [`findings/`](../review-agents/run-2026-11-09/findings/): the eight specialist reports in full, with the 335-row Kayla cross-check in `01-architecture-flow.md`.
 - [`kayla_checklist.md`](../review-agents/run-2026-11-09/kayla_checklist.md): her notes, numbered. The layout options are scored on these same IDs.
 - [`citation-check.md`](../review-agents/run-2026-11-09/citation-check.md): the citation re-run.

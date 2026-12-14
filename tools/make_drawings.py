@@ -2146,19 +2146,26 @@ def sheet_cover(pdf):
     bg.text(X0, 23.05, PROJECT, fontsize=30, weight="bold", va="top")
     bg.text(X0, 22.15, "Drawings for engineering review and building permit preparation - Alberta",
             fontsize=15, va="top")
-    img = plt.imread(ROOT / "docs" / "house" / "house_front.png")[:, :, :3]
-    ih, iw = img.shape[:2]
+    # The front and back renders come from docs/house/ (see the README for
+    # the commands). They were removed on 2026-12-14 with the superseded
+    # layout; until they are re-rendered the cover leaves their space blank.
     w = 11.6
-    h = w * ih / iw
     ix = DRAW[0] + DRAW[2] - w
-    ax = fig.add_axes([ix / SHEET_W, (23.2 - h) / SHEET_H, w / SHEET_W, h / SHEET_H])
-    ax.imshow(img)
-    ax.axis("off")
-    back = plt.imread(ROOT / "docs" / "house" / "house_back.png")[:, :, :3]
-    bh = w * back.shape[0] / back.shape[1]
-    ax = fig.add_axes([ix / SHEET_W, 0.9 / SHEET_H, w / SHEET_W, bh / SHEET_H])
-    ax.imshow(back)
-    ax.axis("off")
+    h = w * 0.469  # the front render's proportions, kept when it is missing
+    for name, top in (("house_front.png", True), ("house_back.png", False)):
+        path = ROOT / "docs" / "house" / name
+        if not path.exists():
+            print(f"  cover: docs/house/{name} is missing, left blank (render it first)",
+                  file=sys.stderr)
+            continue
+        img = plt.imread(path)[:, :, :3]
+        ih = w * img.shape[0] / img.shape[1]
+        if top:
+            h = ih
+        ax = fig.add_axes([ix / SHEET_W, ((23.2 - ih) if top else 0.9) / SHEET_H,
+                           w / SHEET_W, ih / SHEET_H])
+        ax.imshow(img)
+        ax.axis("off")
     fs = 9.6
     # ---- column 1: project data, building area, code basis
     A = AREAS

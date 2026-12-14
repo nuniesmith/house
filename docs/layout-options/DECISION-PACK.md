@@ -18,14 +18,14 @@ _For Jordan and Kayla. Three options for the new main floor, built on the review
 
 **Ranked recommendation: 1. C, 2. B, 3. A.** C leads 6 of the 10 criteria outright and shares 2 more. B is second on Kayla's notes (98 plan items in, against C's 112 and A's 76). The reasoning, what C gives up, and the cheap hybrids are below. **The choice is yours.**
 
-![Current plan](../review-agents/run-2026-11-09/renders/current_main_floor_plan.png)
+*(Image removed 2026-12-14 as superseded: Current plan, `docs/review-agents/run-2026-11-09/renders/current_main_floor_plan.png`. Restore with `git checkout ab36edc -- docs/review-agents/run-2026-11-09/renders/current_main_floor_plan.png`.)*
 _Today's plan (the model on `main`), for reference._
 
-![Option A](option-a-evolve-current/plan_a.png)
-![Option B](option-b-as-drawn-plus-kayla/plan_b.png)
-![Option C](option-c-clean-sheet/plan_c.png)
+*(Image removed 2026-12-14 as superseded: Option A, `docs/layout-options/option-a-evolve-current/plan_a.png`. Restore with `git checkout ab36edc -- docs/layout-options/option-a-evolve-current/plan_a.png`.)*
+*(Image removed 2026-12-14 as superseded: Option B, `docs/layout-options/option-b-as-drawn-plus-kayla/plan_b.png`. Restore with `git checkout ab36edc -- docs/layout-options/option-b-as-drawn-plus-kayla/plan_b.png`.)*
+*(Image removed 2026-12-14 as superseded: Option C, `docs/layout-options/option-c-clean-sheet/plan_c.png`. Restore with `git checkout ab36edc -- docs/layout-options/option-c-clean-sheet/plan_c.png`.)*
 
-3D views: [A](option-a-evolve-current/3d_a.png) · [B](option-b-as-drawn-plus-kayla/3d_b.png) · [C](option-c-clean-sheet/3d_c.png). Basement and stair: [A](option-a-evolve-current/basement_plan_a.png) · [B](option-b-as-drawn-plus-kayla/basement_plan_b.png) · [C](option-c-clean-sheet/basement_plan_c.png).
+3D views: A *(removed 2026-12-14)* · B *(removed 2026-12-14)* · C *(removed 2026-12-14)*. Basement and stair: A *(removed 2026-12-14)* · B *(removed 2026-12-14)* · C *(removed 2026-12-14)*.
 
 ---
 

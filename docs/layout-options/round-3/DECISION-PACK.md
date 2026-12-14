@@ -34,9 +34,9 @@ It keeps the library on the main floor and holds the main floor near 3,500 sq ft
 
 **The choice is yours.** The questions are at the end.
 
-![Option H](option-h-knuckle-hub/plan_h.png)
+*(Image removed 2026-12-14 as superseded: Option H, `docs/layout-options/round-3/option-h-knuckle-hub/plan_h.png`. Restore with `git checkout ab36edc -- docs/layout-options/round-3/option-h-knuckle-hub/plan_h.png`.)*
 
-3D view: [H](option-h-knuckle-hub/3d_h.png). Basement: [H](option-h-knuckle-hub/basement_plan_h.png). Round 2 for comparison: [D](../round-2/option-d-compact-l/plan_d.png) · [F](../round-2/option-f-your-sizes-fitted/plan_f.png).
+3D view: H *(removed 2026-12-14)*. Basement: H *(removed 2026-12-14)*. Round 2 for comparison: D *(removed 2026-12-14)* · F *(removed 2026-12-14)*.
 
 ---
 
