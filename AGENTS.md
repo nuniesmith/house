@@ -168,7 +168,13 @@ If you find private data already committed, stop and tell Jordan and Kayla. Don'
 
 **Shared library:** `models/house_lib.scad` holds the floor-to-floor height and the stair. Every level `use`s it, and so does `models/shop.scad`.
 
-**Tools:** you need `openscad` (run it headless with `xvfb-run -a openscad …`) and Python 3 with matplotlib, shapely and ezdxf.
+**Tools:** you need `openscad` (run it headless with `xvfb-run -a openscad …`) and Python 3 with matplotlib, shapely and ezdxf. On Debian or Ubuntu, `.agents/setup` installs them all (Amp orbs run it automatically); it has been checked with OpenSCAD 2021.01.
+
+**Checks after a model change** (GitHub runs the first two on every pull request that touches `models/` or `tools/`)
+
+- `python3 tools/check_layout.py`: the layout checker, about 2 s. It exits non-zero on any problem.
+- `python3 tools/model_data.py > /dev/null`: fails if `models/export.scad` warns.
+- `python3 tools/make_drawings.py` takes about 3 minutes and **writes tracked files in `docs/permit/`**. Until §6 step 6, run it only in a scratch copy of the repo, so no superseded drawings get committed.
 
 ## 9. Git
 

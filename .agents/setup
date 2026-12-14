@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Amp orb setup: installs what the models and tools need (AGENTS.md §8).
+#   openscad         renders the models and echoes their tables
+#   xvfb, xauth      headless PNG renders (`xvfb-run -a openscad ...`)
+#   matplotlib, shapely, ezdxf, numpy   tools/make_drawings.py
+# Idempotent: skips apt entirely when every package is already installed.
+set -euo pipefail
+
+packages=(openscad xvfb xauth python3-matplotlib python3-shapely python3-ezdxf python3-numpy)
+
+missing=()
+for p in "${packages[@]}"; do
+  dpkg-query -W -f='${Status}' "$p" 2>/dev/null | grep -q "install ok installed" || missing+=("$p")
+done
+
+sudo=""
+[ "$(id -u)" -eq 0 ] || sudo="sudo"
+
+if [ ${#missing[@]} -gt 0 ]; then
+  echo "setup: installing ${missing[*]}"
+  start=$SECONDS
+  $sudo apt-get update -qq
+  $sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${missing[@]}"
+  echo "setup: apt install took $((SECONDS - start))s"
+else
+  echo "setup: packages already installed"
+fi
+
+openscad --version 2>&1
+python3 -c "import matplotlib, shapely, ezdxf; print('setup: python deps ok')"
