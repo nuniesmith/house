@@ -170,7 +170,7 @@ If you find private data already committed, stop and tell Jordan and Kayla. Don'
 
 **Tools:** you need `openscad` (run it headless with `xvfb-run -a openscad …`) and Python 3 with matplotlib, shapely and ezdxf. On Debian or Ubuntu, `.agents/setup` installs them all (Amp orbs run it automatically); it has been checked with OpenSCAD 2021.01.
 
-**Checks after a model change**
+**Checks after a model change** (GitHub runs the first two on every pull request that touches `models/` or `tools/`)
 
 - `python3 tools/check_layout.py`: the layout checker, about 2 s. It exits non-zero on any problem.
 - `python3 tools/model_data.py > /dev/null`: fails if `models/export.scad` warns.
