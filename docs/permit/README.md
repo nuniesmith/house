@@ -6,14 +6,24 @@ readers:
 - the **engineer** who reviews the design and engineers the structure;
 - **you**, getting from here to an Alberta building permit.
 
-It is generated from the model in `models/`, so it always matches the
-3D design. Regenerate it after any model change with
+> **2026-12-14: this package describes the November 2026 layout, which is
+> now superseded.**
+>
+> - The drawing set (PDF) and the DXF plans were removed with the old
+>   images. They are in git history at `ab36edc`.
+> - The schedules and the numbers below still describe the November model.
+> - The package is regenerated once the model follows the new floor plan
+>   (see `AGENTS.md` §6).
+> - The method, the permit roadmap and the code flags still apply.
+
+It is generated from the model in `models/`, so it matches the 3D design as
+it was when generated. Regenerate it after any model change with
 `python3 tools/make_drawings.py`.
 
 | File | What |
 |---|---|
-| [`House-Drawing-Set.pdf`](House-Drawing-Set.pdf) | 14 sheets, 24 × 36 in (ARCH D). Plans at 3/16" = 1'-0"; details at 1/4" to 3/4" |
-| [`cad/`](cad/) | The main floor, basement and foundation plans as DXF files (inches, layered), for the engineer's or a drafter's CAD |
+| `House-Drawing-Set.pdf` *(removed 2026-12-14)* | 14 sheets, 24 × 36 in (ARCH D). Plans at 3/16" = 1'-0"; details at 1/4" to 3/4" |
+| `cad/` *(removed 2026-12-14)* | The main floor, basement and foundation plans as DXF files (inches, layered), for the engineer's or a drafter's CAD |
 | [`schedules/`](schedules/) | Door, window and room schedules (CSV) |
 | this README | The engineering brief (§4), the Alberta permit roadmap (§6), the code flags (§7) and the Phase 1 rough-ins (§8) |
 

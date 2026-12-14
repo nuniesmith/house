@@ -31,11 +31,11 @@ _For Jordan and Kayla. Three main-floor options for the round-2 brief: a main fl
 
 **The first decision is yours, and the pack can't make it:** the 3,000 cap and Kayla's Nov 11 list can't both hold (next section). The reasoning, what each option gives up, the hybrids and the questions for you are below.
 
-![Option D](option-d-compact-l/plan_d.png)
-![Option E](option-e-linear-ranch/plan_e.png)
-![Option F](option-f-your-sizes-fitted/plan_f.png)
+*(Image removed 2026-12-14 as superseded: Option D, `docs/layout-options/round-2/option-d-compact-l/plan_d.png`. Restore with `git checkout ab36edc -- docs/layout-options/round-2/option-d-compact-l/plan_d.png`.)*
+*(Image removed 2026-12-14 as superseded: Option E, `docs/layout-options/round-2/option-e-linear-ranch/plan_e.png`. Restore with `git checkout ab36edc -- docs/layout-options/round-2/option-e-linear-ranch/plan_e.png`.)*
+*(Image removed 2026-12-14 as superseded: Option F, `docs/layout-options/round-2/option-f-your-sizes-fitted/plan_f.png`. Restore with `git checkout ab36edc -- docs/layout-options/round-2/option-f-your-sizes-fitted/plan_f.png`.)*
 
-3D views: [D](option-d-compact-l/3d_d.png) · [E](option-e-linear-ranch/3d_e.png) · [F](option-f-your-sizes-fitted/3d_f.png). Basements: [D](option-d-compact-l/basement_plan_d.png) · [E](option-e-linear-ranch/basement_plan_e.png) · [F](option-f-your-sizes-fitted/basement_plan_f.png). Today's plan: [main floor](../../review-agents/run-2026-11-09/renders/current_main_floor_plan.png).
+3D views: D *(removed 2026-12-14)* · E *(removed 2026-12-14)* · F *(removed 2026-12-14)*. Basements: D *(removed 2026-12-14)* · E *(removed 2026-12-14)* · F *(removed 2026-12-14)*. Today's plan: main floor *(removed 2026-12-14)*.
 
 ## Your list, added up
 

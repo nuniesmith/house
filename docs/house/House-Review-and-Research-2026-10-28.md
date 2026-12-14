@@ -664,7 +664,7 @@ A takeoff for a build this size is normally organized **by assembly/build stage*
 | Owner duties | Maintain the wellhead sanitary, inspect cap/casing/grading, keep contamination sources away and downslope, monitor pumping/non-pumping levels, and **properly plug any abandoned wells** on the property — an open old well is a direct contamination path into the aquifer. |
 | Setbacks from septic | See the warning box below — sources found disagree, and this must be confirmed at design. |
 
-> **Correction (Nov 3, 2026):** the Standard of Practice 2021 table is now in hand: tank 10 m and field 15 m from a well, field 10 m from a basement or crawl space. See [`permit/README.md`](permit/README.md) §2.1. The 30 m rule below is superseded.
+> **Correction (Nov 3, 2026):** the Standard of Practice 2021 table is now in hand: tank 10 m and field 15 m from a well, field 10 m from a basement or crawl space. See [`permit/README.md`](../permit/README.md) §2.1. The 30 m rule below is superseded.
 >
 > **Setback caution (read this):** Alberta's Private Sewage Systems Standard of Practice separation distances are the controlling document, and secondary sources found in this pass disagree: several cite **15 m (50 ft) minimum between a soil-based treatment field and a water source/well**, while acreage due-diligence checklists commonly cite **30 m to the septic system**. Alberta's own safety-tips summary also lists 15 m (50 ft) from a water source for a treatment system, with much larger distances (90–100 m) applying to lagoons and water bodies, not ordinary fields.
 > **Design decision:** plan the site layout with **at least 30 m between the well and any septic tank/field, well uphill of the septic**, and have the certified septic designer confirm the exact Standard of Practice distances for the chosen system type. On a rural acreage this is normally easy to achieve — but it must be drawn on the site plan *before* the house, well, septic, geothermal field and driveway are fixed, because all five compete for the yard.
@@ -1066,7 +1066,7 @@ afterwards.*
 October 2026. Reviewed: the architect's main-floor plan, the hand-drawn
 basement sketch, the OpenSCAD models as of `c28a5f8`, and Kayla's notes.
 
-![The house as modelled now: blue hipped roof, wraparound front porch](docs/house_front.png)
+*(Image removed 2026-12-14 as superseded: The house as modelled now: blue hipped roof, wraparound front porch. Restore with `git checkout ab36edc -- docs/house/house_front.png`.)*
 
 ## Summary
 
@@ -1101,7 +1101,7 @@ basement sketch, the OpenSCAD models as of `c28a5f8`, and Kayla's notes.
 
 | As drawn (`changes = false`) | With the changes |
 |---|---|
-| ![Main floor as drawn](docs/main_floor_as_drawn.png) | ![Main floor with Kayla's changes](docs/main_floor_plan.png) |
+| *(Image removed 2026-10-30 as superseded: Main floor as drawn. Restore with `git show 8966752:docs/main_floor_as_drawn.png > main_floor_as_drawn.png`.)* | *(Image removed 2026-12-14 as superseded: Main floor with Kayla's changes. Restore with `git checkout ab36edc -- docs/house/main_floor_plan.png`.)* |
 
 ### Round 2: hall, laundries, kitchen, dining, basement
 
@@ -1256,7 +1256,7 @@ Printed sizes were used as checks, with these findings:
 
 ## 4. Basement: model vs. the sketch
 
-![Basement: theater, pool, utilities, rec room / library with the stair and coffee station, music room](docs/basement_plan.png)
+*(Image removed 2026-12-14 as superseded: Basement: theater, pool, utilities, rec room / library with the stair and coffee station, music room. Restore with `git checkout ab36edc -- docs/house/basement_plan.png`.)*
 
 Fixed:
 
@@ -1360,5 +1360,5 @@ A full render prints "may not be a valid 2-manifold". The old model did too;
 it's harmless for viewing, and only an STL meant for 3D printing would need a
 repair pass.
 
-![Exploded view: main floor over the basement](docs/house_exploded.png)
-![From the back: outdoor living, office and master porches](docs/house_back.png)
+*(Image removed 2026-12-14 as superseded: Exploded view: main floor over the basement. Restore with `git checkout ab36edc -- docs/house/house_exploded.png`.)*
+*(Image removed 2026-12-14 as superseded: From the back: outdoor living, office and master porches. Restore with `git checkout ab36edc -- docs/house/house_back.png`.)*

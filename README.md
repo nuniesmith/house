@@ -3,39 +3,43 @@
 OpenSCAD models of the house, the shop and the site. Units are feet;
 visualisation only, not construction documents.
 
-The house was redesigned in November 2026. The new plans are
-[`docs/house/main_floor.jpg`](docs/house/main_floor.jpg) and
-[`docs/house/basement.jpg`](docs/house/basement.jpg). See
-[`docs/house/Redesign-and-Spec-2026-11-02.md`](docs/house/Redesign-and-Spec-2026-11-02.md)
-for:
+**Start with [`AGENTS.md`](AGENTS.md).** It is the shared brief for Jordan,
+Kayla and any agent: the current state, the privacy rules (this repository
+is public) and the workflow.
 
-- how the plans became the model, and what changed;
-- the stair between the floors;
-- the foundation;
-- the concrete for the indoor pool and its hot tub;
-- the stadium-tiered theater floor;
-- the basement exit stair;
-- the open questions.
+Where things stand (2026-12-14):
 
-**Engineering and permits:**
-[`docs/permit/`](docs/permit/README.md) is the hand-off package for the
-engineer. It holds:
+- The floor plan is being drawn in **Plan7Architect**, outside the repo.
+  The models and images will be rebuilt from it once it is final.
+- The requirements are in
+  [`docs/house/Program-Review-2026-12-14.md`](docs/house/Program-Review-2026-12-14.md).
+  The decisions and open questions are in [`DECISIONS.md`](DECISIONS.md).
+- The models in `models/` still show the **November 2026 layout**, which is
+  now superseded. [`docs/house/Redesign-and-Spec-2026-11-02.md`](docs/house/Redesign-and-Spec-2026-11-02.md)
+  describes how that model was built. It covers:
+  - the stair;
+  - the foundation;
+  - the pool and hot tub concrete;
+  - the tiered theater floor;
+  - the basement exit stair.
 
-- a 14-sheet drawing set (PDF), generated from the model;
-- the plans as DXF files;
-- the door, window and room schedules;
+**Engineering and permits:** [`docs/permit/`](docs/permit/README.md) holds:
+
 - the engineering brief;
-- the Alberta permit roadmap and checklist.
+- the Alberta permit roadmap and checklist;
+- the door, window and room schedules.
 
-Read its §1 first: the house is over the 600 m² size limit for Part 9 of
-the building code as drawn.
+All of these were written for the November layout. Its drawing set and DXF
+plans were removed with the old images. `tools/make_drawings.py` regenerates
+them once the model follows the new plan.
 
-![Both levels, cut east-west](docs/house/cutaway.png)
+Its §1 still applies to any plan: the 600 m² building-area limit for Part 9
+of the building code.
 
 | File | What |
 |---|---|
-| `models/main_floor.scad` | Main level from `main_floor.jpg`: rooms, doors, windows, kitchen and bath fixtures, furniture, porches, hipped roof, the floor framing |
-| `models/basement.scad` | Lower level from `basement.jpg`, with 12 ft ceilings: music room, gym, theater, pool + spa + pool bath, pet room, living room, utility, laundry, the exit stair up to the back yard, and windows in two light wells |
+| `models/main_floor.scad` | Main level of the November 2026 layout: rooms, doors, windows, kitchen and bath fixtures, furniture, porches, hipped roof, the floor framing |
+| `models/basement.scad` | Lower level of the November 2026 layout, with 12 ft ceilings: music room, gym, theater, pool + spa + pool bath, pet room, living room, utility, laundry, the exit stair up to the back yard, and windows in two light wells |
 | `models/foundation.scad` | The concrete: ICF basement walls and footings, slab, theater tiers, pool + spa shells, the exit stair's areaway, frost walls, garage slab, porch piers, and the earth for sections |
 | `models/house_combined.scad` | Everything together (it `use`s the files above): assembled, exploded, foundation and section views |
 | `models/house_lib.scad` | Shared modules, the floor-to-floor height and the stair |
@@ -48,18 +52,41 @@ the building code as drawn.
 
 Research and planning documents live in `docs/`:
 
-- `docs/house/` has the plans, the redesign notes and spec, and the renders.
-- `docs/permit/` has the engineering review and permit package.
-- `docs/House-Review-and-Research-2026-10-28.md` is the earlier house review
-  and build research for Alberta.
-- `docs/shop/` has the shop base plan, with its drawn plans and renders.
-  The shop is a later, separate project. The plan's utility-hub and tunnel
-  ideas are superseded (see its Nov 3 note).
+- `docs/house/` has the program review, the earlier reviews and the
+  November spec.
+- `docs/house/House-Review-and-Research-2026-10-28.md` is the earlier house
+  review and build research for Alberta.
+- `docs/layout-options/` has layout options rounds 1–3 (A–H), with their
+  decision packs and review panels.
+- `docs/review-agents/` has the November multi-agent review, plus Kayla's
+  notes and checklist.
+- `docs/permit/` has the engineering brief and the permit roadmap.
+- `docs/shop/` has Jordan's shop base plan, with renders of the shop model.
+  The shop is a later, separate project. Its utility-hub and tunnel ideas
+  are superseded (see its Nov 3 note).
 
-| | |
-|---|---|
-| ![Main floor](docs/house/main_floor_plan.png) | ![Basement](docs/house/basement_plan.png) |
-| ![Section A](docs/house/section_a.png) | ![Section D: pool and spa](docs/house/section_d.png) |
+## Images
+
+On 2026-12-14 the renders of superseded layouts were removed. That covers:
+
+- the November model's plans, sections and 3D views, and the plan scans
+  they were traced from;
+- the renders of layout options A–H;
+- the old drawing set (PDF and DXF);
+- the site renders and the shop's tunnel-era diagrams.
+
+New images come from the model once it follows the Plan7Architect plan
+(`AGENTS.md` §6).
+
+Every removed file is still in git history. To restore one, for example
+Option H's plan:
+
+```bash
+git checkout ab36edc -- docs/layout-options/round-3/option-h-knuckle-hub/plan_h.png
+```
+
+You can also re-render any of them from its SCAD file, which is still in the
+repo (see the commands below).
 
 ## Options
 
@@ -138,6 +165,14 @@ openscad -o plan.png --imgsize=3600,2300 --projection=o \
 openscad -o section_a.png --imgsize=3000,1000 --projection=o \
   --camera=69,40,-4,90,0,0,190 -D 'mode="section"' -D 'section="A"' house_combined.scad
 ```
+
+`tools/make_drawings.py` puts two renders on its cover sheet:
+
+- `docs/house/house_front.png`, a three-quarter front view of
+  `house_combined.scad` with `mode="assembled"`, about 2000 px wide;
+- `docs/house/house_back.png`, the back view.
+
+Render both first. If either is missing, the cover leaves its space blank.
 
 For sections B–D, look east with `--camera=<x>,25,-4,90,0,270,150`;
 for E, look north with `--camera=57,65.75,-7,90,0,0,70`.
