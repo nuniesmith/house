@@ -27,13 +27,13 @@ The full requirements are in [`docs/house/Program-Review-2026-12-14.md`](docs/ho
 - [ ] **Q1.** Basement ceiling: 9 ft or 10 ft? *Who:* Jordan and Kayla. *See:* Program review C1.
 - [ ] **Q2.** Pool: fully or partly recessed, and what size (15 × 15, 10 × 20 or 12 × 24 ft)? Needed before the foundation design. *Who:* Jordan and Kayla. *See:* C2.
 - [ ] **Q3.** Theatre: mandatory or high priority? Tiers cast in the slab, or built up on top? *Who:* Jordan and Kayla. *See:* C3.
-- [ ] **Q4.** A separate dining room, or a dining zone for 8 that stretches to 20 or more? *Who:* Jordan and Kayla. *See:* C4.
+- [ ] **Q4.** Separate dining room or expandable living/dining zone? Use the revised capacity below. *Who:* Jordan and Kayla. *See:* C4.
 - [ ] **Q5.** Music room priority. *Who:* Jordan and Kayla. *See:* C5.
 - [ ] **Q6.** Gym priority, and whether it gets a basement room. *Who:* Jordan and Kayla. *See:* C6.
 - [ ] **Q7.** How many pickup-length garage bays: 1 or 3? *Who:* Jordan and Kayla. *See:* C7.
 - [ ] **Q8.** Is the outdoor kitchen/BBQ screened or open? Drop the screened porch as a hot tub spot? *Who:* Jordan and Kayla. *See:* C8.
 - [ ] **Q9.** Radiant floors and snowmelt: confirm which areas (the questionnaire answer starts "No hydronic"). *Who:* Jordan. *See:* C9.
-- [ ] **Q10.** Kitchen ventilation (Step 11B): cooking fuel, hood type, cooktop wall, and which use gets the one exterior wall. *Who:* Kayla and Jordan. *See:* §7.6.
+- [ ] **Q10.** Kitchen ventilation: Kayla's preferences are recorded below. Confirm the shared layout with Jordan. *See:* §7.6.
 - [ ] **Q11.** The access order before the basement is used: stair lift, elevator timing, accessible route, interim main-floor shelter (Q74–Q77). *Who:* Jordan and Kayla. *See:* §8.
 - [ ] **Q12.** Exterior basement entrance: keep or drop (cost, snow, moisture). *Who:* Jordan and Kayla. *See:* D4.
 - [ ] **Q13.** Option H as the layout base: Kayla's sign-off. *Who:* Kayla. *See:* §1.
@@ -41,9 +41,23 @@ The full requirements are in [`docs/house/Program-Review-2026-12-14.md`](docs/ho
 - [ ] **Q15.** Will there be an upper floor? The questionnaire says optional spaces only. *Who:* Jordan and Kayla. *See:* §5.3.
 - [ ] **Q16.** Engineer review: basement wall height (CS-01), pool shell and recess, elevator pit, garage attic storage. *Who:* Engineer. *See:* §12.
 
+- [ ] **Q17.** Review aquatic equipment, structure, entry, phasing and sauna G158–174 with Jordan before selecting a scheme. *Who:* Jordan and Kayla.
+- [ ] **Q18.** Confirm IT equipment, rack space, power, cooling and backup needs before sizing the room. *Who:* Jordan.
+
 ## Decision log
 
 Newest first.
+
+### 2026-12-16
+
+Kayla's [Step 11 design brief](docs/house/Step-11-2026-12-16.md) records the decisions by source ID. These update the December 14 program without settling joint layout choices.
+
+- **B1–56:** Gas if available, otherwise induction. Decorative outdoor-vented hood; either wall with a short duct. Give the sink the window if the duct stays short, otherwise prioritize workflow.
+- **C1–58, D1–132:** Group wet services, maximize feasible stacking and compare laundry locations at the suite and mudroom. Separate litter facilities from mechanical service access.
+- **E1–174:** Close the kitchen off from formal living and dining. Seat 6–8 at the formal table, expandable to 10–12. The 20+ capacity is across spaces, superseding the earlier single-table target.
+- **F1–186:** Side-by-side office desks. Keep a dedicated window seat even if library functions move. Compare theatre seating and retain the gym as optional.
+- **G1–157:** Plan within the basement footprint for now. Defer remaining aquatic choices to joint review. Provide dry and wet access if one bathroom serves both.
+- **H1–90:** Open garage washing, independent ventilation, accessible mechanical services and space for IT expansion. H91 onward unanswered.
 
 ### 2026-12-14
 

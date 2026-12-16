@@ -19,7 +19,7 @@ When the state of the project changes, update §2 in the same change, so the nex
 - **The models:** OpenSCAD, in **feet**. They are for visualisation and planning only. **Not construction documents, not engineered.**
 - **Who decides:** Jordan and Kayla. Agents gather evidence, draft, check and model. **Jordan and Kayla make the choices.**
 
-## 2. Standing state (2026-12-14). Read before modelling anything
+## 2. Standing state (2026-12-16). Read before modelling anything
 
 **The floor plan**
 
@@ -56,7 +56,7 @@ When the state of the project changes, update §2 in the same change, so the nex
 
 **Kayla's planning interview**
 
-- It resumes at **Step 11B**, kitchen ventilation.
+- [Step 11 decisions through H90](docs/house/Step-11-2026-12-16.md) update the program. Resume at **H91–108**, household storage. B–F are complete. G is paused for Jordan, including G158–174. His IT equipment inventory is pending too.
 - The planning workbook, checkpoints and chat logs stay **outside** this repo, because they hold private details (§3).
 
 **History**
@@ -119,7 +119,7 @@ If you find private data already committed, stop and tell Jordan and Kayla. Don'
 
 ## 6. The workflow from here
 
-1. **Finish the questions.** That means Kayla's interview from Step 11B, and the open questions in `DECISIONS.md`.
+1. **Finish the questions.** Resume at the point in §2 and check the open questions in `DECISIONS.md`.
 2. **Finish the floor plan** in Plan7Architect.
 3. **Bring the plan into the repo.**
    - Export each level, and the site plan if drawn, as PDF. Add DXF or DWG too, if your edition exports it.

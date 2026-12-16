@@ -59,7 +59,7 @@ The latest decisions win over older studies (CP3: "The latest decisions take pre
 
 - Steps 1–10 are complete for preliminary planning.
 - Step 11A (whole-house ventilation) is complete, with provisional recommendations.
-- **It resumes at Step 11B (kitchen ventilation).** The "yes to all" answer to V-B1–B25 needs a real choice wherever the options exclude each other (§7.6).
+- [Step 11 decisions through H90](Step-11-2026-12-16.md) supersede conflicting requirements below. Resume at H91. Aquatic decisions await Jordan.
 
 **Room register**
 
@@ -166,7 +166,7 @@ PC gives the areas: 10 × 20 = 200 sq ft and 12 × 24 = 288 sq ft, against 225 s
   - a convertible nook with an opaque partition.
 - Gatherings: typically 8 people, occasionally 20 or more (HS3 Start).
 
-**Decide:** a separate dining room, or a dining zone that seats 8 every day and stretches to 20 or more.
+**Decide:** separate dining room or expandable living/dining zone. Both use the revised capacity in §10.
 
 ### C5. Music room priority
 
@@ -529,9 +529,9 @@ From HS3 Sun and LS. The compass points are candidates; check them against the r
 - HRV or ERV: depends (V-A2, A3).
 - The pool area needs humidity monitoring and its own humidity control (M; V-A9, A17).
 
-### 7.6 Kitchen ventilation (Step 11B, pending)
+### 7.6 Kitchen ventilation (Step 11B)
 
-Kayla answered "yes to all" to V-B1–B25, but several of those are alternatives that exclude each other. Each group below needs one answer before equipment is chosen.
+The earlier blanket response covered Q78–85 only. See [Kayla's B1–56 choices](Step-11-2026-12-16.md) for the following layout questions.
 
 1. **Cooking fuel:** gas (B2), induction (B3) or both (B4). Jordan: gas if available, otherwise induction (JQ-G9).
 2. **Hood:** concealed in cabinetry (B5), decorative (B6), recessed in the ceiling (B7) or downdraft (B8).
@@ -539,7 +539,7 @@ Kayla answered "yes to all" to V-B1–B25, but several of those are alternatives
 4. **The one exterior wall** (B56): which comes first — the sink, the cooktop, both, workflow, or redesign first. This one shapes the floor plan, because the sink under a window is already mandatory (HS3 Wet rooms #1).
 5. **Make-up air** (B23, B24): it depends on hood size and how airtight the house is. The mechanical designer sizes it; it needs a code check.
 
-V-B26–B55 (scullery, beverage station, smells) are not answered yet.
+Use the same brief for the scullery, beverage station, odour control and cooling.
 
 ## 8. Construction phasing: move-in or later
 
@@ -710,7 +710,7 @@ When the plan arrives, an agent checks it against this list before anything is m
 11. Bedroom 2 has a full bath, preferably an ensuite. *(HS3 #13, #14, M)*
 12. The office holds two side-by-side workstations, and the library can be closed off with a sliding partition. *(HS3 #21, M)*
 13. The library is on the main floor with a window seat. If not, the fallback in KC R3/R4 (office shelving plus a basement library) is recorded in `DECISIONS.md`. *(HS3 #8, #22)*
-14. The dining area meets the C4 decision: 8 people every day, 20 or more occasionally. *(HS3 Start; JQ-G6)*
+14. Test 6–8 formal seats, 10–12 expanded and 20+ across gathering spaces. Keep an accessible route outside in both arrangements. *(E148–159)*
 15. The living room seats six and has a gas or electric fireplace. *(HS3 #7; JQ-G18)*
 16. There is at least one of a nook or keeping room, with a table for 5–6. *(HS3 #4, #5)*
 17. Coat closet and porch:
