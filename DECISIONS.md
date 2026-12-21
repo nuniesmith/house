@@ -48,6 +48,15 @@ The full requirements are in [`docs/house/Program-Review-2026-12-14.md`](docs/ho
 
 Newest first.
 
+### 2026-12-20
+
+Kayla's [planning brief through Step 13](docs/house/Steps-11-13-2026-12-20.md) supersedes the December 16 interview stopping point. These are design requirements and preferences, not joint layout approval.
+
+- **11H91–149, 11I1–113:** Keep basement storage usable at move-in. Coordinate envelope thickness, service routes and maintenance access before sizing rooms.
+- **12A–J:** Protect sleep, bathroom privacy and calls. Contain bass and equipment vibration. Allow overnight laundry without fixing its location.
+- **13A–H:** Screen household clutter from the entry, preserve bedroom and pool privacy, and keep the kitchen out of through-routes. Separate the shop approach from guest arrival.
+- **13I97–142:** Finish the main floor first. Defer basement finishes and allow partial deferral upstairs if built. Exclude two-storey rooms. Protect usable clearances before reducing area.
+
 ### 2026-12-16
 
 Kayla's [Step 11 design brief](docs/house/Step-11-2026-12-16.md) records the decisions by source ID. These update the December 14 program without settling joint layout choices.

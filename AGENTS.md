@@ -19,7 +19,7 @@ When the state of the project changes, update §2 in the same change, so the nex
 - **The models:** OpenSCAD, in **feet**. They are for visualisation and planning only. **Not construction documents, not engineered.**
 - **Who decides:** Jordan and Kayla. Agents gather evidence, draft, check and model. **Jordan and Kayla make the choices.**
 
-## 2. Standing state (2026-12-16). Read before modelling anything
+## 2. Standing state (2026-12-20). Read before modelling anything
 
 **The floor plan**
 
@@ -56,7 +56,7 @@ When the state of the project changes, update §2 in the same change, so the nex
 
 **Kayla's planning interview**
 
-- [Step 11 decisions through H90](docs/house/Step-11-2026-12-16.md) update the program. Resume at **H91–108**, household storage. B–F are complete. G is paused for Jordan, including G158–174. His IT equipment inventory is pending too.
+- Read [Step 11 through H90](docs/house/Step-11-2026-12-16.md) and [the updates through Step 13](docs/house/Steps-11-13-2026-12-20.md) alongside the program. Resume at **14A, A1–15**, general circulation. The questions are unanswered. Jordan's 11G review (including G158–174) and IT equipment inventory remain open.
 - The planning workbook, checkpoints and chat logs stay **outside** this repo, because they hold private details (§3).
 
 **History**
