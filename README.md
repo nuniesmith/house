@@ -13,8 +13,7 @@ Where things stand (2026-12-20):
   The models and images will be rebuilt from it once it is final.
 - The requirements are in
   [`docs/house/Program-Review-2026-12-14.md`](docs/house/Program-Review-2026-12-14.md).
-  Read [Step 11 through H90](docs/house/Step-11-2026-12-16.md) and the
-  [updates through Step 13](docs/house/Steps-11-13-2026-12-20.md) alongside it.
+  Read the [Step 11](docs/house/Step-11-2026-12-16.md) and [Step 12–13](docs/house/Step-12-13-2026-12-20.md) updates alongside it.
   The decisions and open questions are in [`DECISIONS.md`](DECISIONS.md).
 - The models in `models/` still show the **November 2026 layout**, which is
   now superseded. [`docs/house/Redesign-and-Spec-2026-11-02.md`](docs/house/Redesign-and-Spec-2026-11-02.md)

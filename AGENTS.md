@@ -56,7 +56,7 @@ When the state of the project changes, update §2 in the same change, so the nex
 
 **Kayla's planning interview**
 
-- Read [Step 11 through H90](docs/house/Step-11-2026-12-16.md) and [the updates through Step 13](docs/house/Steps-11-13-2026-12-20.md) alongside the program. Resume at **14A, A1–15**, general circulation. The questions are unanswered. Jordan's 11G review (including G158–174) and IT equipment inventory remain open.
+- [Step 11 decisions](docs/house/Step-11-2026-12-16.md) and [Steps 12–13](docs/house/Step-12-13-2026-12-20.md) update the program. Resume at **13D, D23–36** (outdoor sightlines and screened porch). 11G is paused for Jordan, including G158–174. His IT inventory, music and theatre levels, and shop distance are pending too.
 - The planning workbook, checkpoints and chat logs stay **outside** this repo, because they hold private details (§3).
 
 **History**

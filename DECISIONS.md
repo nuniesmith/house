@@ -43,6 +43,8 @@ The full requirements are in [`docs/house/Program-Review-2026-12-14.md`](docs/ho
 
 - [ ] **Q17.** Review aquatic equipment, structure, entry, phasing and sauna G158–174 with Jordan before selecting a scheme. *Who:* Jordan and Kayla.
 - [ ] **Q18.** Confirm IT equipment, rack space, power, cooling and backup needs before sizing the room. *Who:* Jordan.
+- [ ] **Q19.** Music and theatre: instruments, playback levels, tactile seating and whether the theatre gets carpet. *Who:* Jordan.
+- [ ] **Q20.** Shop distance from the house and heavy-vehicle route. *Who:* Jordan and Kayla.
 
 ## Decision log
 
@@ -50,12 +52,12 @@ Newest first.
 
 ### 2026-12-20
 
-Kayla's [planning brief through Step 13](docs/house/Steps-11-13-2026-12-20.md) supersedes the December 16 interview stopping point. These are design requirements and preferences, not joint layout approval.
+Kayla's answers continue in the [Step 11](docs/house/Step-11-2026-12-16.md) and [Step 12–13](docs/house/Step-12-13-2026-12-20.md) briefs.
 
-- **11H91–149, 11I1–113:** Keep basement storage usable at move-in. Coordinate envelope thickness, service routes and maintenance access before sizing rooms.
-- **12A–J:** Protect sleep, bathroom privacy and calls. Contain bass and equipment vibration. Allow overnight laundry without fixing its location.
-- **13A–H:** Screen household clutter from the entry, preserve bedroom and pool privacy, and keep the kitchen out of through-routes. Separate the shop approach from guest arrival.
-- **13I97–142:** Finish the main floor first. Defer basement finishes and allow partial deferral upstairs if built. Exclude two-storey rooms. Protect usable clearances before reducing area.
+- **H91–149:** Basement storage plus main-floor storage at the point of use. Reversible tree storage in the elevator reserve until the elevator is installed. Garage sorting station and secure equipment storage at the house; no garden shed.
+- **I1–113:** Simple projections or L-shaped wings, no enclosed courtyard. Exceed code insulation and apply Passive House principles without certification. Summer targets below 70°F generally and 66–67°F in the primary bedroom. Keep plumbing inside the envelope and use concealed access panels wherever practical.
+- **Step 12:** Bathroom privacy and bass containment come first. Plumbing consolidation wins over acoustic separation, with treatment instead. The kitchen is never a through-route. No installed carpet outside a possible theatre, closed stair risers, nothing loud under bedrooms.
+- **Step 13A–D:** No view of the main couch, kitchen work surfaces, bedroom doors or toilets from the front door. Glazed doors except bedrooms and bathrooms. No island seating. The primary bedroom is never a passage. The couch faces a TV on a different wall from the fireplace.
 
 ### 2026-12-16
 
