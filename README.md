@@ -7,13 +7,13 @@ visualisation only, not construction documents.
 Kayla and any agent: the current state, the privacy rules (this repository
 is public) and the workflow.
 
-Where things stand (2026-12-16):
+Where things stand (2026-12-20):
 
 - The floor plan is being drawn in **Plan7Architect**, outside the repo.
   The models and images will be rebuilt from it once it is final.
 - The requirements are in
   [`docs/house/Program-Review-2026-12-14.md`](docs/house/Program-Review-2026-12-14.md).
-  Read the [Step 11 updates through H90](docs/house/Step-11-2026-12-16.md) alongside it.
+  Read the [Step 11](docs/house/Step-11-2026-12-16.md) and [Step 12–13](docs/house/Step-12-13-2026-12-20.md) updates alongside it.
   The decisions and open questions are in [`DECISIONS.md`](DECISIONS.md).
 - The models in `models/` still show the **November 2026 layout**, which is
   now superseded. [`docs/house/Redesign-and-Spec-2026-11-02.md`](docs/house/Redesign-and-Spec-2026-11-02.md)

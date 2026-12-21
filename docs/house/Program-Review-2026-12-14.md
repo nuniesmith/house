@@ -59,7 +59,7 @@ The latest decisions win over older studies (CP3: "The latest decisions take pre
 
 - Steps 1–10 are complete for preliminary planning.
 - Step 11A (whole-house ventilation) is complete, with provisional recommendations.
-- [Step 11 decisions through H90](Step-11-2026-12-16.md) supersede conflicting requirements below. Resume at H91. Aquatic decisions await Jordan.
+- [Step 11](Step-11-2026-12-16.md) and [Step 12–13](Step-12-13-2026-12-20.md) decisions supersede conflicting requirements below. Resume at 13D. Aquatic decisions await Jordan.
 
 **Room register**
 
